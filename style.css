@@ -529,6 +529,65 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.1; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* =========================================================
+   STATEMENT — tagline
+   ========================================================= */
+.statement {
+  position: relative;
+  overflow: clip;
+  padding: clamp(100px, 13vw, 180px) 0;
+  text-align: center;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, #f4efe7, var(--paper));
+}
+.statement::before {
+  content: "\201C";
+  position: absolute; left: 50%; top: clamp(10px, 3vw, 40px);
+  translate: -50% 0;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(10rem, 22vw, 20rem);
+  line-height: 1;
+  color: rgba(184, 149, 90, .18);
+  pointer-events: none;
+}
+.statement .container { position: relative; }
+.statement-text {
+  max-width: 19ch;
+  margin: 26px auto 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2.3rem, 5.6vw, 5.2rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+/* inline span so the fill flows line by line, in reading order */
+.statement-text > span {
+  color: transparent;
+  background: linear-gradient(90deg, var(--text) 50%, rgba(23, 19, 20, .16) 50%);
+  background-size: 200% 100%;
+  background-position: 0 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-box-decoration-break: slice;
+  box-decoration-break: slice;
+}
+.statement-text em {
+  font-family: var(--italic);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -.01em;
+  color: var(--wine-2);
+}
+.statement-sign {
+  display: inline-flex; align-items: center; gap: 14px;
+  margin-top: 34px;
+  font-family: var(--italic);
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--muted);
+}
+.statement-sign::before, .statement-sign::after { content: ""; width: 40px; height: 1px; background: var(--champagne); }
+
+/* =========================================================
    ABOUT — case-study layout
    ========================================================= */
 .about { position: relative; overflow: clip; padding: clamp(100px, 12vw, 170px) 0; background: var(--ivory); }
@@ -1094,13 +1153,14 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.1; }
 
 .footer {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 30px;
-  padding: 26px clamp(20px, 5vw, 72px) 34px;
+  padding: 26px clamp(20px, 5vw, 72px) 104px;
   border-top: 1px solid var(--line-light);
   font-size: .84rem;
   color: rgba(248, 245, 239, .55);
 }
 .footer .brand { color: var(--ivory); font-size: 1rem; }
 .footer .brand img { width: 32px; height: 32px; }
+.footer-tagline { font-family: var(--italic); font-style: italic; font-size: 1.1rem; color: rgba(248, 245, 239, .7); text-align: center; }
 .to-top { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ivory); transition: color .3s; }
 .to-top .ico { width: 15px; height: 15px; transition: transform .4s var(--ease); }
 .to-top:hover { color: var(--champagne-2); }
@@ -1144,6 +1204,11 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.1; }
   .about-intro { view-timeline: --scrib block; }
   .scribble path { animation: draw ease-out both; animation-timeline: --scrib; animation-range: entry 50% cover 60%; }
   @keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+
+  /* tagline fills with ink, word by word, as it scrolls through */
+  .statement-text { view-timeline: --stmt block; }
+  .statement-text > span { animation: ink-fill linear both; animation-timeline: --stmt; animation-range: entry 30% cover 45%; }
+  @keyframes ink-fill { from { background-position: 100% 0; } to { background-position: 0 0; } }
 
   /* stat count-up as the tiles scroll in */
   .facts .count { animation: count ease-out both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
@@ -1252,5 +1317,5 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.1; }
     animation-delay: 0s !important;
     transition-duration: .01ms !important;
   }
-  .reveal, .reveal-img, .hero-word-wrap, .hero-person, .bg-word { animation: none !important; }
+  .reveal, .reveal-img, .hero-word-wrap, .hero-person, .bg-word, .statement-text > span { animation: none !important; }
 }
