@@ -5,43 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Geraldjek Torres — UI/UX Designer &amp; Front-End Developer</title>
   <meta name="description" content="Portfolio of Geraldjek Torres, a UI/UX-focused Front-End Developer with 3 years of React JS experience building systems for government and education.">
-  <meta name="theme-color" content="#07070b">
+  <meta name="theme-color" content="#5a0c17">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero-overhead.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Theme switch (pure CSS: the label in the nav toggles this checkbox) -->
-  <input type="checkbox" id="theme" class="theme-input" aria-label="Switch to light theme">
-
   <!-- Icon sprite -->
   <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
-    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol>
-    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
-    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.59 7.59"/><circle cx="11" cy="11" r="2"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
-    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></symbol>
-    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></symbol>
-    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
-    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V6m0 0-6 6m6-6 6 6"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></symbol>
     <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-4v12l-6-4"/></symbol>
     <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3z"/></symbol>
@@ -50,616 +30,484 @@
     <symbol id="i-filesearch" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h5M14 2v6h6M20 8v3"/><circle cx="16.5" cy="16.5" r="2.5"/><path d="m21 21-2.7-2.7"/></symbol>
     <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"/><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></symbol>
     <symbol id="i-folder" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></symbol>
-    <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M4 2.5 20 10l-7 2.3L10.5 20z" fill="currentColor" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></symbol>
-    <symbol id="i-react" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></symbol>
     <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-9-1 2-2 3-3.5 3.5C11 7 11 4 9 2c0 4-4 6-4 12 0 4 3 8 7 8z"/></symbol>
   </svg>
 
-  <div class="page">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
 
-    <!-- Animated background -->
-    <div class="bg" aria-hidden="true">
-      <div class="blob b1"></div>
-      <div class="blob b2"></div>
-      <div class="blob b3"></div>
-      <div class="grid-lines"></div>
-      <div class="noise"></div>
-    </div>
-    <div class="progress" aria-hidden="true"></div>
+  <!-- ================= TOP BAR WITH FOLDER TABS ================= -->
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Geraldjek Torres, back to top">
+      <img src="assets/logo.png" alt="" width="36" height="36">
+      <span>Geraldjek Torres</span>
+    </a>
+    <nav class="tabs" aria-label="Primary">
+      <a class="tab is-active" href="#top"><svg class="ico"><use href="#i-star"/></svg>Portfolio</a>
+      <a class="tab hide-sm" href="#about"><svg class="ico"><use href="#i-star"/></svg>About</a>
+      <a class="tab" href="#works"><svg class="ico"><use href="#i-star"/></svg>Works</a>
+      <a class="tab hide-sm" href="#career"><svg class="ico"><use href="#i-star"/></svg>Career</a>
+      <a class="tab" href="#contact"><svg class="ico"><use href="#i-star"/></svg>Let's talk</a>
+    </nav>
+    <a class="topbar-cta" href="Resume-Geraldjek-Torres.pdf" download><span>Résumé</span> <svg class="ico"><use href="#i-down"/></svg></a>
+  </header>
 
-    <!-- ============ NAV ============ -->
-    <header class="nav">
-      <div class="nav-inner container">
-        <a href="#top" class="logo" aria-label="Geraldjek Torres, back to top">
-          <img class="logo-mark" src="assets/logo.png" alt="" width="44" height="44">
-          <span class="logo-text">Geraldjek<span>.</span></span>
-        </a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <div class="nav-actions">
-          <label for="theme" class="theme-btn" title="Toggle light / dark">
-            <svg class="moon"><use href="#i-moon"/></svg>
-            <svg class="sun"><use href="#i-sun"/></svg>
-          </label>
-          <a href="#contact" class="btn btn-primary btn-sm">Hire me <svg class="arrow"><use href="#i-arrow"/></svg></a>
+  <!-- Floating nav (appears after the hero) -->
+  <nav class="float-nav" aria-label="Quick navigation">
+    <a href="#top" class="hide-xs">Top</a>
+    <a href="#about">About</a>
+    <a href="#works">Works</a>
+    <a href="#career">Career</a>
+    <a href="#contact" class="fn-cta">Let's talk</a>
+  </nav>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-light" aria-hidden="true"></div>
+
+      <h1 class="sr-only">Geraldjek Torres, UI/UX Designer and Front-End Developer</h1>
+
+      <div class="hero-word-wrap" aria-hidden="true">
+        <div class="hero-word">
+          <span style="--i:0">p</span><span style="--i:1">o</span><span style="--i:2">r</span><span style="--i:3">t</span><span style="--i:4">f</span><span style="--i:5">o</span><span style="--i:6">l</span><span style="--i:7">i</span><span style="--i:8">o</span>
         </div>
       </div>
-    </header>
 
-    <!-- Mobile dock -->
-    <nav class="dock" aria-label="Mobile">
-      <a href="#top"><svg><use href="#i-home"/></svg><span>Home</span></a>
-      <a href="#about"><svg><use href="#i-user"/></svg><span>About</span></a>
-      <a href="#work"><svg><use href="#i-grid"/></svg><span>Work</span></a>
-      <a href="#experience"><svg><use href="#i-briefcase"/></svg><span>Career</span></a>
-      <a href="#contact"><svg><use href="#i-send"/></svg><span>Contact</span></a>
-    </nav>
+      <div class="hero-figure">
+        <img class="hero-person" src="assets/hero-overhead.webp" width="784" height="1496" alt="Geraldjek Torres in a black suit, smiling up at the camera" fetchpriority="high">
+      </div>
 
-    <main id="top">
+      <div class="hero-left">
+        <span class="kicker"><svg class="ico"><use href="#i-star"/></svg> Portfolio · 2026</span>
+        <p>UI/UX-focused front-end developer crafting clean, intuitive interfaces for government and education.</p>
+        <a class="link-line" href="#works">View selected works <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
 
-      <!-- ============ HERO ============ -->
-      <section class="hero container">
-        <div class="hero-copy">
-          <span class="badge load" style="--i:0"><span class="pulse"></span> Open to UI/UX &amp; Front-End roles</span>
+      <div class="hero-right">
+        <p class="hero-by">by Geraldjek Torres</p>
+        <p class="hero-roles">UI/UX Designer <i></i> Front-End Developer</p>
+      </div>
 
-          <p class="hello load" style="--i:1">Hi, I'm <strong>Geraldjek Torres</strong> <span class="wave">👋</span></p>
+      <div class="hero-foot">
+        <span class="avail"><i></i> Open to UI/UX &amp; Front-End roles</span>
+        <span class="hide-sm">Bulacan, Philippines</span>
+      </div>
+    </section>
 
-          <h1 class="hero-title">
-            <span class="line"><span style="--i:2">I turn complex</span></span>
-            <span class="line"><span style="--i:3">requirements into</span></span>
-            <span class="line"><span style="--i:4"><em class="serif grad">clean, intuitive</em></span></span>
-            <span class="line"><span style="--i:5">interfaces.</span></span>
-          </h1>
+    <!-- ================= INTRO ================= -->
+    <section class="intro" id="intro">
+      <div class="blur-device" aria-hidden="true"></div>
+      <div class="blur-orb" aria-hidden="true"></div>
 
-          <div class="roles load" style="--i:6">
-            <span class="sr-only">UI/UX Designer, Front-End Developer, React JS Developer</span>
-            <span class="roles-prefix" aria-hidden="true">/ </span>
-            <span class="roles-window" aria-hidden="true">
-              <span class="roles-track">
-                <span>UI/UX Designer</span>
-                <span>Front-End Developer</span>
-                <span>React JS Developer</span>
-                <span>UI/UX Designer</span>
-              </span>
-            </span>
-          </div>
+      <div class="container intro-grid">
+        <div class="intro-copy">
+          <span class="kicker reveal"><svg class="ico"><use href="#i-star"/></svg> (01) Introduction</span>
 
-          <p class="lead load" style="--i:7">
-            3 years of hands-on React JS, shipping user-focused systems for
-            government and education, from the <strong>MMDA Single Ticketing System</strong>
-            to a complete <strong>Smart Campus</strong> suite.
+          <h2 class="display reveal">
+            The <span class="circled"><em>details</em><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M162 9C86 4 12 22 9 55c-3 34 70 50 150 47 78-3 134-24 131-55C287 18 222 5 140 11"/></svg></span>
+            make the difference.
+          </h2>
+
+          <p class="intro-sub reveal">Part designer. Part developer. Fully invested in interfaces that feel effortless to use.</p>
+
+          <p class="intro-text reveal">
+            I'm <strong>Geraldjek!</strong> I turn business requirements into clean, intuitive screens, then build them
+            in React JS for systems people rely on every day, like the traffic ticketing platform MMDA uses today.
           </p>
 
-          <div class="cta-row load" style="--i:8">
-            <a href="#work" class="btn btn-primary btn-lg">See my work <svg class="arrow"><use href="#i-arrow"/></svg></a>
-            <a href="Resume-Geraldjek-Torres.pdf" class="btn btn-ghost btn-lg" download>Download résumé <svg><use href="#i-down"/></svg></a>
+          <p class="intro-lead reveal">And I bring that thinking into the work through:</p>
+
+          <div class="svc-cards">
+            <article class="svc svc-ink reveal">
+              <span class="svc-no">i.</span>
+              <h3>UI/UX Design</h3>
+              <p>Layout, user flow and interface design, from the first sketch to the final build.</p>
+            </article>
+            <article class="svc svc-wine reveal">
+              <span class="svc-no">ii.</span>
+              <h3>Front-End Development</h3>
+              <p>Responsive React JS apps, integrated with real APIs and covered by Playwright tests.</p>
+            </article>
           </div>
 
-          <ul class="stats load" style="--i:9">
-            <li>
-              <span class="sr-only">3+</span>
-              <strong aria-hidden="true"><span class="count" style="--to:3"></span><i>+</i></strong>
-              <span>Years with React JS</span>
-            </li>
-            <li>
-              <span class="sr-only">14+</span>
-              <strong aria-hidden="true"><span class="count" style="--to:14"></span><i>+</i></strong>
-              <span>Systems &amp; modules built</span>
-            </li>
-            <li>
-              <span class="sr-only">2</span>
-              <strong aria-hidden="true"><span class="count" style="--to:2"></span></strong>
-              <span>Sectors: Gov &amp; Education</span>
-            </li>
+          <ul class="also reveal">
+            <li>API Integration</li><li>Playwright Testing</li><li>Azure DevOps</li><li>Git &amp; GitHub</li><li>Supabase</li><li>AI-Assisted Dev</li>
           </ul>
         </div>
 
-        <!-- Portrait styled like a selected frame on a design canvas -->
-        <div class="hero-visual load" style="--i:4">
-          <div class="portrait">
-            <div class="portrait-glow" aria-hidden="true"></div>
-            <div class="frame-label" aria-hidden="true"><span>#</span> Frame / geraldjek-torres</div>
-            <div class="portrait-frame">
-              <img src="assets/geraldjek-torres.jpg" alt="Portrait of Geraldjek Torres" width="820" height="1068">
-              <span class="handle tl" aria-hidden="true"></span>
-              <span class="handle tr" aria-hidden="true"></span>
-              <span class="handle bl" aria-hidden="true"></span>
-              <span class="handle br" aria-hidden="true"></span>
-            </div>
-            <div class="frame-size" aria-hidden="true">Hug × Fill</div>
-
-            <div class="cursor cursor-a" aria-hidden="true"><svg><use href="#i-cursor"/></svg><span>Designer</span></div>
-            <div class="cursor cursor-b" aria-hidden="true"><svg><use href="#i-cursor"/></svg><span>Developer</span></div>
-
-            <div class="chip chip-react" aria-hidden="true"><svg><use href="#i-react"/></svg> React JS</div>
-            <div class="chip chip-test" aria-hidden="true"><span class="tick"><svg><use href="#i-check"/></svg></span> Playwright: all tests passed</div>
-          </div>
-        </div>
-
-        <a href="#marquee" class="scroll-hint" aria-label="Scroll down">
-          <span class="mouse"><span></span></span>
-          <span>Scroll</span>
-        </a>
-      </section>
-
-      <!-- ============ MARQUEE ============ -->
-      <div class="marquee" id="marquee" aria-label="Tools and technologies">
-        <div class="band band-back" aria-hidden="true">
-          <div class="band-track reverse">
-            <ul><li>Clean</li><li>Intuitive</li><li>Responsive</li><li>Accessible</li><li>User-focused</li><li>Consistent</li><li>Tested</li></ul>
-            <ul><li>Clean</li><li>Intuitive</li><li>Responsive</li><li>Accessible</li><li>User-focused</li><li>Consistent</li><li>Tested</li></ul>
-          </div>
-        </div>
-        <div class="band band-front">
-          <div class="band-track">
-            <ul><li>React JS</li><li>UI/UX Design</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>REST API</li><li>Playwright</li><li>Supabase</li><li>Azure DevOps</li><li>Git &amp; GitHub</li><li>C# .NET</li><li>AI-Assisted Dev</li></ul>
-            <ul aria-hidden="true"><li>React JS</li><li>UI/UX Design</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>REST API</li><li>Playwright</li><li>Supabase</li><li>Azure DevOps</li><li>Git &amp; GitHub</li><li>C# .NET</li><li>AI-Assisted Dev</li></ul>
-          </div>
-        </div>
+        <figure class="intro-figure">
+          <div class="arch" aria-hidden="true"></div>
+          <img class="reveal-img" src="assets/portrait-chair.webp" width="1037" height="1287" alt="Geraldjek Torres in a black suit, seated in an office chair and on a phone call" loading="lazy">
+          <figcaption class="note-card">
+            <span class="dot"></span>
+            <span><b>Currently</b> open to new roles</span>
+          </figcaption>
+        </figure>
       </div>
+    </section>
 
-      <!-- ============ ABOUT ============ -->
-      <section id="about" class="section container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">01 · About</span>
-            <h2>A front-end developer with a <em class="serif grad">designer's eye</em>.</h2>
-          </div>
-          <p>I care about the moment someone opens a screen and instantly knows what to do. That's the bar I build to.</p>
-        </div>
+    <!-- ================= MARQUEE ================= -->
+    <div class="band" aria-label="Skills">
+      <div class="band-track">
+        <ul><li>UI/UX Design</li><li>React JS</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>REST API Integration</li><li>Playwright</li><li>Supabase</li><li>Azure DevOps</li><li>Git &amp; GitHub</li><li>C# .NET</li><li>AI-Assisted Development</li></ul>
+        <ul aria-hidden="true"><li>UI/UX Design</li><li>React JS</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>REST API Integration</li><li>Playwright</li><li>Supabase</li><li>Azure DevOps</li><li>Git &amp; GitHub</li><li>C# .NET</li><li>AI-Assisted Development</li></ul>
+      </div>
+    </div>
 
-        <div class="about-grid">
-          <article class="card about-main reveal">
-            <span class="card-kicker">Overview</span>
-            <p class="about-big">
-              Results-driven Front-End Developer with <mark>3 years of hands-on React JS</mark>,
-              building responsive, user-focused web apps for the <mark>government and education</mark> sectors.
+    <!-- ================= ABOUT (case-study style) ================= -->
+    <section class="about" id="about">
+      <div class="bg-word" aria-hidden="true">about</div>
+
+      <div class="container">
+        <div class="about-top">
+          <figure class="about-figure">
+            <img class="reveal-img" src="assets/portrait-chin.webp" width="977" height="1065" alt="Portrait of Geraldjek Torres resting his chin on his hand and smiling" loading="lazy">
+            <figcaption class="about-caption">Geraldjek M. Torres<em>UI/UX · Front-End</em></figcaption>
+          </figure>
+
+          <div class="about-intro">
+            <span class="kicker reveal"><svg class="ico"><use href="#i-star"/></svg> (02) About</span>
+            <p class="about-lede reveal">
+              Geraldjek is a <strong>results-driven front-end developer</strong> with 3 years of hands-on React JS
+              experience, building responsive, <strong>user-focused web apps</strong> for the government and education sectors.
             </p>
-            <p>
-              I've delivered large-scale systems including the MMDA Single Ticketing System, the Everyday Emergency
-              Operation Center (EEOC), HRIS, Payroll, Accounting and a complete Smart Campus suite.
-            </p>
-            <blockquote>
-              “Recognized as a strong UI/UX developer who turns business requirements into clean, intuitive interfaces.”
-            </blockquote>
-            <p>
-              I'm experienced in API integration, automated testing with Playwright and team development with
-              Azure DevOps and GitHub, and I use AI tools to move faster and raise output quality.
-            </p>
-          </article>
-
-          <article class="card about-loc reveal">
-            <div class="radar" aria-hidden="true">
-              <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
-              <span class="radar-pin"><svg><use href="#i-pin"/></svg></span>
-            </div>
-            <div>
-              <span class="card-kicker">Based in</span>
-              <h3>San Ildefonso, Bulacan</h3>
-              <p class="muted">Philippines · GMT+8</p>
-            </div>
-          </article>
-
-          <article class="card about-edu reveal">
-            <div class="icon-box"><svg><use href="#i-cap"/></svg></div>
-            <span class="card-kicker">Education</span>
-            <h3>BS Information Technology</h3>
-            <p class="muted">Bulacan Agricultural State College · Graduated July 2023</p>
-          </article>
-
-          <article class="card about-lang reveal">
-            <div class="icon-box"><svg><use href="#i-globe"/></svg></div>
-            <span class="card-kicker">Languages</span>
-            <div class="greet" aria-hidden="true"><span>Kumusta!</span><span>Hello!</span></div>
-            <p class="muted">Filipino · English</p>
-          </article>
-
-          <article class="card about-award reveal">
-            <div class="icon-box"><svg><use href="#i-award"/></svg></div>
-            <span class="card-kicker">Academic Award · 2019</span>
-            <h3>BASC Honor Student</h3>
-            <p class="muted">Institute of Engineering and Applied Technology</p>
-          </article>
-
-          <article class="card about-org reveal">
-            <div class="icon-box"><svg><use href="#i-users"/></svg></div>
-            <span class="card-kicker">Leadership · 2022</span>
-            <h3>BITS Officer</h3>
-            <p class="muted">Builders of Information Technology Society, BASC</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- ============ SERVICES ============ -->
-      <section id="services" class="section container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">02 · What I do</span>
-            <h2>From the first wireframe to the <em class="serif grad">final build</em>.</h2>
+            <svg class="scribble" viewBox="0 0 170 100" aria-hidden="true"><path pathLength="100" d="M160 12c-18 30-46 52-80 50-22-1-30-18-18-26 14-9 30 8 20 26-11 20-40 28-70 26"/><path pathLength="100" d="M24 76l-12 12 16 6"/></svg>
           </div>
-          <p>I lead UI/UX implementation end to end, covering layout, user flow, components, integration and tests.</p>
         </div>
 
-        <div class="services">
-          <article class="card service reveal">
-            <span class="service-num">01</span>
-            <div class="icon-box lg"><svg><use href="#i-pen"/></svg></div>
-            <h3>UI/UX Design</h3>
-            <p>Layouts, user flows and interaction patterns that turn business requirements into screens people understand at a glance.</p>
-          </article>
-          <article class="card service reveal">
-            <span class="service-num">02</span>
-            <div class="icon-box lg"><svg><use href="#i-code"/></svg></div>
-            <h3>Front-End Development</h3>
-            <p>Responsive, component-driven React JS applications built for real government and enterprise users.</p>
-          </article>
-          <article class="card service reveal">
-            <span class="service-num">03</span>
-            <div class="icon-box lg"><svg><use href="#i-plug"/></svg></div>
-            <h3>API Integration</h3>
-            <p>Connecting front-end modules to back-end services with clean request handling and response management.</p>
-          </article>
-          <article class="card service reveal">
-            <span class="service-num">04</span>
-            <div class="icon-box lg"><svg><use href="#i-flask"/></svg></div>
-            <h3>Automated Testing</h3>
-            <p>End-to-end tests written in Playwright so critical user flows keep working from release to release.</p>
-          </article>
-          <article class="card service reveal">
-            <span class="service-num">05</span>
-            <div class="icon-box lg"><svg><use href="#i-users"/></svg></div>
-            <h3>Team Collaboration</h3>
-            <p>Azure DevOps for project management, GitHub for version control and day-to-day code collaboration.</p>
-          </article>
-          <article class="card service reveal">
-            <span class="service-num">06</span>
-            <div class="icon-box lg"><svg><use href="#i-sparkles"/></svg></div>
-            <h3>AI-Assisted Development</h3>
-            <p>Using AI tools to cut repetitive work, speed up delivery and raise the quality of every build.</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- ============ WORK ============ -->
-      <section id="work" class="section container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">03 · Selected work</span>
-            <h2>Systems real people <em class="serif grad">rely on</em> every day.</h2>
+        <div class="about-cols">
+          <div class="reveal">
+            <h3>The focus:</h3>
+            <p>Recognized as a strong UI/UX developer who turns business requirements into <strong>clean, intuitive interfaces</strong>, leading front-end UI/UX from layout and user flow to the final build.</p>
           </div>
-          <p>A look at the platforms I've designed and built. The previews are illustrations, recreated in CSS.</p>
+          <div class="reveal">
+            <h3>The toolkit:</h3>
+            <p>React JS, JavaScript, HTML, CSS and basic C# .NET. <strong>API integration</strong>, automated end-to-end testing with <strong>Playwright</strong>, Azure DevOps, GitHub and AI-assisted development.</p>
+          </div>
+          <div class="reveal">
+            <h3>The track record:</h3>
+            <p>The <strong>MMDA Single Ticketing System</strong>, the Everyday Emergency Operation Center, HRIS, Payroll, Accounting and a complete <strong>Smart Campus</strong> suite.</p>
+          </div>
         </div>
 
-        <div class="work-grid">
+        <ul class="facts">
+          <li class="reveal">
+            <span class="sr-only">3+</span>
+            <b aria-hidden="true"><span class="count" style="--to:3"></span>+</b>
+            <span>Years of React JS</span>
+          </li>
+          <li class="reveal">
+            <span class="sr-only">14+</span>
+            <b aria-hidden="true"><span class="count" style="--to:14"></span>+</b>
+            <span>Systems &amp; modules built</span>
+          </li>
+          <li class="reveal">
+            <span class="sr-only">2</span>
+            <b aria-hidden="true"><span class="count" style="--to:2"></span></b>
+            <span>Sectors: Gov &amp; Education</span>
+          </li>
+          <li class="reveal">
+            <b>BSIT</b>
+            <span>Graduated July 2023</span>
+          </li>
+          <li class="reveal">
+            <b>Honor</b>
+            <span>Student, BASC 2019</span>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-          <!-- EEOC -->
-          <article class="card project p-eeoc reveal">
-            <div class="mock mock-map" aria-hidden="true">
-              <div class="map-streets"></div>
-              <div class="map-river"></div>
-              <span class="map-pin pin-fire" style="--x:22%;--y:36%"><svg><use href="#i-fire"/></svg></span>
-              <span class="map-pin pin-flood" style="--x:52%;--y:66%"></span>
-              <span class="map-pin pin-road" style="--x:50%;--y:20%"></span>
-              <span class="map-pin pin-rescue" style="--x:34%;--y:78%"></span>
-              <div class="map-panel">
-                <div class="panel-title">Live incidents</div>
-                <div class="panel-row"><i class="dot fire"></i>Fire<b>Active</b></div>
-                <div class="panel-row"><i class="dot flood"></i>Flood<b>Monitor</b></div>
-                <div class="panel-row"><i class="dot road"></i>Road clearing<b>En route</b></div>
-                <div class="panel-row"><i class="dot rescue"></i>Animal rescue<b>Done</b></div>
-              </div>
-              <div class="map-dispatch">
-                <span>Request</span><em>Police</em><em>Ambulance</em><em>Tanod</em>
+    <!-- ================= WORKS ================= -->
+    <section class="works" id="works">
+      <div class="container">
+        <header class="sec-head reveal">
+          <div>
+            <span class="kicker"><svg class="ico"><use href="#i-star"/></svg> (03) Selected works</span>
+            <h2 class="display-xl">Selected <em>works</em></h2>
+          </div>
+          <p>Systems I've built for government, education and enterprise teams. The previews are illustrations, recreated in CSS.</p>
+        </header>
+
+        <!-- 01 EEOC -->
+        <article class="case" style="--panel: var(--wine)">
+          <div class="case-visual reveal">
+            <div class="screen">
+              <div class="screen-bar"><i></i><i></i><i></i><span>eeoc · live incidents</span></div>
+              <div class="screen-body mock-map" aria-hidden="true">
+                <div class="map-streets"></div>
+                <div class="map-river"></div>
+                <span class="map-pin pin-fire" style="--x:22%;--y:38%"><svg class="ico fill"><use href="#i-fire"/></svg></span>
+                <span class="map-pin pin-flood" style="--x:50%;--y:66%"></span>
+                <span class="map-pin pin-road" style="--x:46%;--y:22%"></span>
+                <span class="map-pin pin-rescue" style="--x:30%;--y:80%"></span>
+                <div class="map-panel">
+                  <div class="panel-title">Live incidents</div>
+                  <div class="panel-row"><i class="d1"></i>Fire<b>Active</b></div>
+                  <div class="panel-row"><i class="d2"></i>Flood<b>Monitor</b></div>
+                  <div class="panel-row"><i class="d3"></i>Road clearing<b>En route</b></div>
+                  <div class="panel-row"><i class="d4"></i>Animal rescue<b>Done</b></div>
+                </div>
+                <div class="map-dispatch"><span>Request</span><em>Police</em><em>Ambulance</em><em>Tanod</em></div>
               </div>
             </div>
-            <div class="project-body">
-              <span class="card-kicker">Government · Public Safety</span>
-              <h3>Everyday Emergency Operation Center</h3>
-              <p>A reporting system for fires, road accidents and road clearing, floods and animal rescues, plus requests for police, ambulance and tanod dispatch.</p>
-              <ul class="tags"><li>React JS</li><li>REST API</li><li>UI/UX</li><li>Playwright</li></ul>
-            </div>
-          </article>
+          </div>
+          <div class="case-info reveal">
+            <span class="case-no">01</span>
+            <span class="case-cat">Government · Public Safety</span>
+            <h3>Everyday Emergency Operation Center</h3>
+            <h4>The brief:</h4>
+            <p>A system for reporting fires, road accidents and road clearing, floods and animal rescues, and for requesting police, ambulance and tanod dispatch.</p>
+            <h4>My role:</h4>
+            <p>Developed the EEOC system as a Front-End Developer at RBS Software Solutions.</p>
+            <ul class="tiles"><li>Fire</li><li>Road accidents</li><li>Floods</li><li>Animal rescue</li><li>Police · Ambulance · Tanod</li></ul>
+          </div>
+        </article>
 
-          <!-- STS -->
-          <article class="card project p-sts reveal">
-            <div class="mock mock-ticket" aria-hidden="true">
-              <div class="phone">
-                <div class="phone-notch"></div>
-                <div class="ticket">
-                  <div class="ticket-head"><span>Citation</span><em>Issued</em></div>
-                  <div class="ticket-line w80"></div>
-                  <div class="ticket-line w55"></div>
-                  <div class="ticket-fields">
-                    <div><i></i><b></b></div><div><i></i><b></b></div>
-                    <div><i></i><b></b></div><div><i></i><b></b></div>
+        <!-- 02 STS -->
+        <article class="case flip" style="--panel: var(--paper-3)">
+          <div class="case-visual reveal">
+            <div class="screen">
+              <div class="screen-bar"><i></i><i></i><i></i><span>sts · citation</span></div>
+              <div class="screen-body mock-ticket" aria-hidden="true">
+                <div class="phone">
+                  <div class="phone-notch"></div>
+                  <div class="ticket">
+                    <div class="ticket-head"><span>Citation</span><em>Issued</em></div>
+                    <div class="t-line w80"></div>
+                    <div class="t-line w55"></div>
+                    <div class="t-fields"><div><i></i><b></b></div><div><i></i><b></b></div><div><i></i><b></b></div><div><i></i><b></b></div></div>
+                    <div class="t-violation">Traffic violation</div>
+                    <div class="barcode"></div>
                   </div>
-                  <div class="ticket-violation">Traffic violation</div>
-                  <div class="barcode"></div>
-                </div>
-                <div class="phone-btn">Submit ticket</div>
-              </div>
-            </div>
-            <div class="project-body">
-              <span class="card-kicker">Government · Transport</span>
-              <h3>MMDA Single Ticketing System</h3>
-              <p>Built and supported the traffic violation ticketing platform that MMDA uses today.</p>
-              <ul class="tags"><li>React JS</li><li>REST API</li><li>UI/UX</li></ul>
-            </div>
-          </article>
-
-          <!-- Smart Campus -->
-          <article class="card project p-campus reveal">
-            <div class="project-body">
-              <span class="card-kicker">Education · Full suite</span>
-              <h3>Smart Campus System</h3>
-              <p>A complete Smart Campus suite of eight systems covering learning, online meetings, university records, the library, queuing, document tracking, finance and file management.</p>
-              <ul class="tags"><li>React JS</li><li>UI/UX</li><li>REST API</li><li>Playwright</li></ul>
-            </div>
-            <ul class="modules">
-              <li style="--d:0"><svg><use href="#i-book"/></svg><b>LMS</b><span>Learning Management</span></li>
-              <li style="--d:1"><svg><use href="#i-video"/></svg><b>Virmio</b><span>Video Conferencing</span></li>
-              <li style="--d:2"><svg><use href="#i-landmark"/></svg><b>UIS</b><span>University Information</span></li>
-              <li style="--d:3"><svg><use href="#i-library"/></svg><b>ULS</b><span>University Library</span></li>
-              <li style="--d:4"><svg><use href="#i-queue"/></svg><b>Queuing</b><span>Queue Management</span></li>
-              <li style="--d:5"><svg><use href="#i-filesearch"/></svg><b>DTS</b><span>Document Tracking</span></li>
-              <li style="--d:6"><svg><use href="#i-wallet"/></svg><b>FMS</b><span>Financial Management</span></li>
-              <li style="--d:7"><svg><use href="#i-folder"/></svg><b>Files</b><span>File Management</span></li>
-            </ul>
-          </article>
-
-          <!-- HRIS / Payroll / Accounting -->
-          <article class="card project p-hris reveal">
-            <div class="mock mock-dash" aria-hidden="true">
-              <div class="dash-side">
-                <span class="ds-logo"></span>
-                <span class="ds-item on"></span><span class="ds-item"></span><span class="ds-item"></span><span class="ds-item"></span>
-              </div>
-              <div class="dash-main">
-                <div class="dash-tabs"><em class="on">HRIS</em><em>Payroll</em><em>Accounting</em></div>
-                <div class="dash-kpis">
-                  <div><i></i><b></b></div><div><i></i><b></b></div><div><i></i><b></b></div>
-                </div>
-                <div class="dash-chart">
-                  <span style="--h:42%"></span><span style="--h:68%"></span><span style="--h:54%"></span>
-                  <span style="--h:82%"></span><span style="--h:61%"></span><span style="--h:90%"></span>
-                  <span style="--h:72%"></span><span style="--h:58%"></span><span style="--h:76%"></span>
+                  <div class="phone-btn">Submit ticket</div>
                 </div>
               </div>
             </div>
-            <div class="project-body">
-              <span class="card-kicker">Enterprise · Operations</span>
-              <h3>HRIS, Payroll &amp; Accounting</h3>
-              <p>Enterprise modules for human resources, payroll and accounting operations.</p>
-              <ul class="tags"><li>React JS</li><li>REST API</li><li>UI/UX</li></ul>
-            </div>
-          </article>
-
-          <!-- BRIMS -->
-          <article class="card project p-brims reveal">
-            <div class="mock mock-records" aria-hidden="true">
-              <div class="rec-head"><span></span><em>+ New record</em></div>
-              <div class="rec-row"><i></i><b class="w70"></b><em class="ok">Healthy</em></div>
-              <div class="rec-row"><i></i><b class="w50"></b><em class="warn">Check-up</em></div>
-              <div class="rec-row"><i></i><b class="w60"></b><em class="ok">Healthy</em></div>
-              <div class="rec-row"><i></i><b class="w40"></b><em class="info">Breeding</em></div>
-            </div>
-            <div class="project-body">
-              <span class="card-kicker">Academic · OJT Project</span>
-              <h3>BRIMS</h3>
-              <p>BASC Rabbit Information Management System, built as a student developer during my OJT at Bulacan Agricultural State College.</p>
-              <ul class="tags"><li>Web App</li><li>Records</li></ul>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <!-- ============ PROCESS ============ -->
-      <section id="process" class="section container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">04 · Process</span>
-            <h2>How an idea becomes a <em class="serif grad">shipped</em> screen.</h2>
           </div>
-          <p>Every project goes through the same steps, so the result works for users and holds up in production.</p>
-        </div>
-
-        <ol class="process">
-          <li class="step reveal"><span class="step-no">01</span><h3>Understand</h3><p>Break down the business requirements and get to know the people who'll actually use the system.</p></li>
-          <li class="step reveal"><span class="step-no">02</span><h3>Map the flow</h3><p>Plan user flows and screen structure before a single component gets built.</p></li>
-          <li class="step reveal"><span class="step-no">03</span><h3>Design the UI</h3><p>Craft clean, consistent layouts that make complex tasks feel simple.</p></li>
-          <li class="step reveal"><span class="step-no">04</span><h3>Build in React</h3><p>Turn designs into responsive, reusable components wired to real APIs.</p></li>
-          <li class="step reveal"><span class="step-no">05</span><h3>Test &amp; ship</h3><p>Cover critical flows with Playwright, then ship through Azure DevOps and GitHub.</p></li>
-        </ol>
-      </section>
-
-      <!-- ============ EXPERIENCE ============ -->
-      <section id="experience" class="section container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">05 · Experience</span>
-            <h2>Where I've been <em class="serif grad">building</em>.</h2>
+          <div class="case-info reveal">
+            <span class="case-no">02</span>
+            <span class="case-cat">Government · Transport</span>
+            <h3>MMDA Single Ticketing System</h3>
+            <h4>The brief:</h4>
+            <p>The traffic violation ticketing platform currently used by the MMDA.</p>
+            <h4>My role:</h4>
+            <p>Built and supported the system's front end in React JS.</p>
+            <ul class="tiles"><li>Traffic violations</li><li>Ticketing</li><li>In use by MMDA</li></ul>
           </div>
-          <p>From encoding records to leading UI/UX for government-scale platforms.</p>
-        </div>
+        </article>
 
-        <ol class="timeline">
-          <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Nov 2023 – Nov 2026</span>
-              <span class="tl-place">Diliman, Quezon City</span>
-            </div>
-            <div class="card tl-card">
-              <div class="tl-head">
-                <h3>Front-End Developer</h3>
-                <span class="tl-company">RBS Software Solutions</span>
+        <!-- 03 Smart Campus -->
+        <article class="case" style="--panel: var(--ink-3)">
+          <div class="case-visual reveal">
+            <div class="screen">
+              <div class="screen-bar"><i></i><i></i><i></i><span>smart campus · modules</span></div>
+              <div class="screen-body mock-modules">
+                <ul class="modules">
+                  <li style="--d:0"><svg class="ico"><use href="#i-book"/></svg><b>LMS</b><span>Learning Management</span></li>
+                  <li style="--d:1"><svg class="ico"><use href="#i-video"/></svg><b>Virmio</b><span>Video Conferencing</span></li>
+                  <li style="--d:2"><svg class="ico"><use href="#i-landmark"/></svg><b>UIS</b><span>University Information</span></li>
+                  <li style="--d:3"><svg class="ico"><use href="#i-library"/></svg><b>ULS</b><span>University Library</span></li>
+                  <li style="--d:4"><svg class="ico"><use href="#i-queue"/></svg><b>Queuing</b><span>Queue System</span></li>
+                  <li style="--d:5"><svg class="ico"><use href="#i-filesearch"/></svg><b>DTS</b><span>Document Tracking</span></li>
+                  <li style="--d:6"><svg class="ico"><use href="#i-wallet"/></svg><b>FMS</b><span>Financial Management</span></li>
+                  <li style="--d:7"><svg class="ico"><use href="#i-folder"/></svg><b>Files</b><span>File Management</span></li>
+                </ul>
               </div>
-              <ul class="tl-list">
+            </div>
+          </div>
+          <div class="case-info reveal">
+            <span class="case-no">03</span>
+            <span class="case-cat">Education · Full suite</span>
+            <h3>Smart Campus System</h3>
+            <h4>The brief:</h4>
+            <p>A complete Smart Campus suite of eight systems covering learning, online meetings, university records, the library, queuing, document tracking, finance and file management.</p>
+            <h4>My role:</h4>
+            <p>Built the Smart Campus System, including Virmio, a video conferencing and online meeting platform.</p>
+            <ul class="tiles"><li>LMS</li><li>Virmio</li><li>UIS</li><li>ULS</li><li>Queuing</li><li>DTS</li><li>FMS</li><li>Files</li></ul>
+          </div>
+        </article>
+
+        <!-- 04 HRIS -->
+        <article class="case flip" style="--panel: var(--wine)">
+          <div class="case-visual reveal">
+            <div class="screen">
+              <div class="screen-bar"><i></i><i></i><i></i><span>enterprise · dashboard</span></div>
+              <div class="screen-body mock-dash" aria-hidden="true">
+                <div class="dash-side"><span class="ds-logo"></span><span class="ds-item on"></span><span class="ds-item"></span><span class="ds-item"></span><span class="ds-item"></span></div>
+                <div class="dash-main">
+                  <div class="dash-tabs"><em>HRIS</em><em>Payroll</em><em>Accounting</em></div>
+                  <div class="dash-kpis"><div><i></i><b></b></div><div><i></i><b></b></div><div><i></i><b></b></div></div>
+                  <div class="dash-chart">
+                    <span style="--h:42%"></span><span style="--h:68%"></span><span style="--h:54%"></span><span style="--h:82%"></span><span style="--h:61%"></span><span style="--h:90%"></span><span style="--h:72%"></span><span style="--h:58%"></span><span style="--h:76%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="case-info reveal">
+            <span class="case-no">04</span>
+            <span class="case-cat">Enterprise · Operations</span>
+            <h3>HRIS, Payroll &amp; Accounting</h3>
+            <h4>The brief:</h4>
+            <p>Enterprise modules for human resources, payroll and accounting operations.</p>
+            <h4>My role:</h4>
+            <p>Developed the HRIS, Payroll and Accounting modules on the front end.</p>
+            <ul class="tiles"><li>HRIS</li><li>Payroll</li><li>Accounting</li></ul>
+          </div>
+        </article>
+
+        <!-- 05 BRIMS -->
+        <article class="case" style="--panel: var(--paper-3)">
+          <div class="case-visual reveal">
+            <div class="screen">
+              <div class="screen-bar"><i></i><i></i><i></i><span>brims · records</span></div>
+              <div class="screen-body mock-records" aria-hidden="true">
+                <div class="rec-head"><span></span><em>+ New record</em></div>
+                <div class="rec-row"><i></i><b class="w70"></b><em class="ok">Healthy</em></div>
+                <div class="rec-row"><i></i><b class="w50"></b><em class="warn">Check-up</em></div>
+                <div class="rec-row"><i></i><b class="w60"></b><em class="ok">Healthy</em></div>
+                <div class="rec-row"><i></i><b class="w40"></b><em class="info">Breeding</em></div>
+              </div>
+            </div>
+          </div>
+          <div class="case-info reveal">
+            <span class="case-no">05</span>
+            <span class="case-cat">Academic · OJT project</span>
+            <h3>BRIMS</h3>
+            <h4>The brief:</h4>
+            <p>The BASC Rabbit Information Management System for Bulacan Agricultural State College.</p>
+            <h4>My role:</h4>
+            <p>Developed BRIMS as a student developer during my OJT, Feb 2022 to Jan 2023.</p>
+            <ul class="tiles"><li>Records</li><li>Web app</li><li>BASC</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CAREER ================= -->
+    <section class="career" id="career">
+      <div class="container">
+        <header class="sec-head reveal">
+          <div>
+            <span class="kicker"><svg class="ico"><use href="#i-star"/></svg> (04) Career</span>
+            <h2 class="display-xl">Career <em>path</em></h2>
+          </div>
+          <p>From encoding records to leading UI/UX implementation for government-scale platforms.</p>
+        </header>
+
+        <ol class="jobs">
+          <li class="job reveal">
+            <span class="job-years">2023 <em>—</em> 2026</span>
+            <div class="job-main">
+              <h3>Front-End Developer</h3>
+              <p class="job-co">RBS Software Solutions · Diliman, Quezon City</p>
+              <ul>
                 <li>Developed and maintained React JS front-ends across multiple government and enterprise systems.</li>
-                <li>Built and supported the <strong>MMDA Single Ticketing System (STS)</strong>, the traffic violation ticketing platform MMDA uses today.</li>
-                <li>Developed the <strong>Everyday Emergency Operation Center (EEOC)</strong> for incident reporting and police, ambulance and tanod dispatch.</li>
-                <li>Built enterprise modules for <strong>HRIS, Payroll and Accounting</strong>, plus the full <strong>Smart Campus</strong> suite.</li>
+                <li>Built and supported the MMDA Single Ticketing System (STS), the traffic violation ticketing platform MMDA uses today.</li>
+                <li>Developed the Everyday Emergency Operation Center (EEOC), enterprise modules for HRIS, Payroll and Accounting, and the full Smart Campus suite.</li>
                 <li>Led UI/UX design implementation, from layout and user flow to the final build.</li>
                 <li>Handled API integration, wrote Playwright end-to-end tests and collaborated through Azure DevOps and GitHub.</li>
               </ul>
-              <ul class="tags"><li>React JS</li><li>UI/UX</li><li>REST API</li><li>Playwright</li><li>Azure DevOps</li><li>GitHub</li></ul>
             </div>
+            <span class="job-dates">Nov 2023 – Nov 2026</span>
           </li>
-
-          <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Aug 2023 – Nov 2023</span>
-              <span class="tl-place">San Ildefonso, Bulacan</span>
+          <li class="job reveal">
+            <span class="job-years">2023</span>
+            <div class="job-main">
+              <h3>Web Developer</h3>
+              <p class="job-co">Bulacan Agricultural State College · San Ildefonso, Bulacan</p>
+              <ul><li>Developed and maintained web applications for the college.</li></ul>
             </div>
-            <div class="card tl-card">
-              <div class="tl-head">
-                <h3>Web Developer</h3>
-                <span class="tl-company">Bulacan Agricultural State College</span>
-              </div>
-              <ul class="tl-list">
-                <li>Developed and maintained web applications for the college.</li>
-              </ul>
-            </div>
+            <span class="job-dates">Aug 2023 – Nov 2023</span>
           </li>
-
-          <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Feb 2022 – Jan 2023</span>
-              <span class="tl-place">San Ildefonso, Bulacan</span>
+          <li class="job reveal">
+            <span class="job-years">2022 <em>—</em> 2023</span>
+            <div class="job-main">
+              <h3>Student Developer · OJT</h3>
+              <p class="job-co">Bulacan Agricultural State College · San Ildefonso, Bulacan</p>
+              <ul><li>Developed BRIMS, the BASC Rabbit Information Management System.</li></ul>
             </div>
-            <div class="card tl-card">
-              <div class="tl-head">
-                <h3>Student Developer · OJT</h3>
-                <span class="tl-company">Bulacan Agricultural State College</span>
-              </div>
-              <ul class="tl-list">
-                <li>Developed BRIMS, the BASC Rabbit Information Management System.</li>
-              </ul>
-            </div>
+            <span class="job-dates">Feb 2022 – Jan 2023</span>
           </li>
-
-          <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Nov 2018 – Jan 2019</span>
-              <span class="tl-place">San Rafael, Bulacan</span>
+          <li class="job reveal">
+            <span class="job-years">2018 <em>—</em> 2019</span>
+            <div class="job-main">
+              <h3>Encoder · OJT</h3>
+              <p class="job-co">Municipality of San Rafael, Bulacan (NBI Clearance)</p>
+              <ul><li>Collected and encoded applicant information for NBI clearance processing.</li></ul>
             </div>
-            <div class="card tl-card">
-              <div class="tl-head">
-                <h3>Encoder · OJT</h3>
-                <span class="tl-company">Municipality of San Rafael (NBI Clearance)</span>
-              </div>
-              <ul class="tl-list">
-                <li>Collected and encoded applicant information for NBI clearance processing.</li>
-              </ul>
-            </div>
+            <span class="job-dates">Nov 2018 – Jan 2019</span>
           </li>
         </ol>
-      </section>
+      </div>
+    </section>
 
-      <!-- ============ EDUCATION & RECOGNITION ============ -->
-      <section id="education" class="section container">
-        <div class="section-head reveal">
+    <!-- ================= EDUCATION & RECOGNITION ================= -->
+    <section class="edu" id="education">
+      <div class="container">
+        <header class="sec-head reveal">
           <div>
-            <span class="eyebrow">06 · Education &amp; growth</span>
-            <h2>Always <em class="serif grad">learning</em>.</h2>
+            <span class="kicker"><svg class="ico"><use href="#i-star"/></svg> (05) Education</span>
+            <h2 class="display-xl">Always <em>learning</em></h2>
           </div>
           <p>The foundation behind the work, plus the seminars and recognition along the way.</p>
-        </div>
+        </header>
 
         <div class="edu-grid">
-          <div class="card edu-col reveal">
-            <h3 class="col-title"><svg><use href="#i-cap"/></svg> Education</h3>
-            <ul class="edu-list">
-              <li>
-                <span class="edu-year">2019 – 2023</span>
-                <b>Bulacan Agricultural State College</b>
-                <span>Bachelor of Science in Information Technology · Graduated July 2023</span>
-              </li>
-              <li>
-                <span class="edu-year">2013 – 2019</span>
-                <b>Carlos F. Gonzales High School</b>
-                <span>TVL in Information and Computer Technology</span>
-              </li>
-              <li>
-                <span class="edu-year">2007 – 2013</span>
-                <b>Anyatam Elementary School</b>
-                <span>San Ildefonso, Bulacan</span>
-              </li>
+          <div class="edu-col reveal">
+            <h3 class="col-title">Education</h3>
+            <ul>
+              <li class="edu-item"><span class="yr">2019–23</span><div><b>Bulacan Agricultural State College</b><span>Bachelor of Science in Information Technology · Graduated July 2023</span></div></li>
+              <li class="edu-item"><span class="yr">2013–19</span><div><b>Carlos F. Gonzales High School</b><span>TVL in Information and Computer Technology</span></div></li>
+              <li class="edu-item"><span class="yr">2007–13</span><div><b>Anyatam Elementary School</b><span>San Ildefonso, Bulacan</span></div></li>
             </ul>
           </div>
-
-          <div class="card edu-col reveal">
-            <h3 class="col-title"><svg><use href="#i-award"/></svg> Trainings, seminars &amp; awards</h3>
-            <ul class="edu-list">
-              <li>
-                <span class="edu-year">2022</span>
-                <b>Officer, Builders of Information Technology Society</b>
-                <span>Bulacan Agricultural State College</span>
-              </li>
-              <li>
-                <span class="edu-year">Nov 2021</span>
-                <b>Intellectual Property Rights of Digital Products</b>
-                <span>Federation of Supreme Student Council &amp; BITS, BASC</span>
-              </li>
-              <li>
-                <span class="edu-year">Dec 2019</span>
-                <b>Cyber Safety: Gabay sa Pagpapanatili ng Kaligtasan sa Paggamit ng Internet</b>
-                <span>Builders of Information Technology Society, BASC</span>
-              </li>
-              <li>
-                <span class="edu-year">Dec 2019</span>
-                <b>Tagisan ng Dalawang Mukha ng Hacking: Banta ng Krimen at Hamon sa Seguridad</b>
-                <span>Builders of Information Technology Society, BASC</span>
-              </li>
-              <li>
-                <span class="edu-year">2019</span>
-                <b>BASC Honor Student</b>
-                <span>Academic Award, Institute of Engineering and Applied Technology</span>
-              </li>
+          <div class="edu-col reveal">
+            <h3 class="col-title">Trainings, seminars &amp; awards</h3>
+            <ul>
+              <li class="edu-item"><span class="yr">2022</span><div><b>Officer, Builders of Information Technology Society</b><span>Bulacan Agricultural State College</span></div></li>
+              <li class="edu-item"><span class="yr">2021</span><div><b>Intellectual Property Rights of Digital Products</b><span>Federation of Supreme Student Council &amp; BITS, BASC · Nov 17</span></div></li>
+              <li class="edu-item"><span class="yr">2019</span><div><b>Cyber Safety: Gabay sa Pagpapanatili ng Kaligtasan sa Paggamit ng Internet</b><span>Builders of Information Technology Society, BASC · Dec 16</span></div></li>
+              <li class="edu-item"><span class="yr">2019</span><div><b>Tagisan ng Dalawang Mukha ng Hacking: Banta ng Krimen at Hamon sa Seguridad</b><span>Builders of Information Technology Society, BASC · Dec 12</span></div></li>
+              <li class="edu-item"><span class="yr">2019</span><div><b>BASC Honor Student</b><span>Academic Award, Institute of Engineering and Applied Technology</span></div></li>
             </ul>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ============ CONTACT ============ -->
-      <section id="contact" class="section container">
-        <div class="contact reveal">
-          <div class="contact-bg" aria-hidden="true">
-            <div class="contact-marquee"><span>Let's work together • Let's work together • Let's work together • </span><span>Let's work together • Let's work together • Let's work together • </span></div>
-          </div>
-          <span class="eyebrow">07 · Contact</span>
-          <h2>Let's build something <em class="serif grad">people love</em> to use.</h2>
-          <p>I'm open to UI/UX Designer and Front-End Developer roles. If your team is hiring, I'd love to hear from you.</p>
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
 
-          <div class="contact-actions">
-            <a href="mailto:geraldjektorres@gmail.com" class="btn btn-primary btn-lg"><svg><use href="#i-mail"/></svg> geraldjektorres@gmail.com</a>
-            <a href="tel:+639109487211" class="btn btn-ghost btn-lg"><svg><use href="#i-phone"/></svg> 0910 948 7211</a>
-          </div>
+      <div class="container contact-inner">
+        <span class="kicker light reveal"><svg class="ico"><use href="#i-star"/></svg> (06) Let's talk</span>
+        <h2 class="contact-title reveal">Let's <em>talk.</em></h2>
+        <p class="contact-sub reveal">Open to UI/UX Designer and Front-End Developer roles. If your team is hiring, I'd love to hear from you.</p>
 
-          <ul class="contact-meta">
-            <li><svg><use href="#i-pin"/></svg> San Ildefonso, Bulacan, PH</li>
-            <li><svg><use href="#i-globe"/></svg> Filipino · English</li>
-            <li><svg><use href="#i-check"/></svg> References available on request</li>
-          </ul>
-        </div>
-      </section>
-    </main>
+        <a class="contact-email reveal" href="mailto:geraldjektorres@gmail.com">geraldjektorres@gmail.com <svg class="ico"><use href="#i-arrow"/></svg></a>
 
-    <!-- ============ FOOTER ============ -->
-    <footer class="footer container">
-      <a href="#top" class="logo" aria-label="Back to top">
-        <img class="logo-mark" src="assets/logo.png" alt="" width="44" height="44">
-        <span class="logo-text">Geraldjek<span>.</span></span>
-      </a>
-      <p>© 2026 Geraldjek Medina Torres. Designed &amp; hand-coded in HTML + CSS.</p>
-      <a href="#top" class="to-top">Back to top <svg><use href="#i-arrow"/></svg></a>
-    </footer>
+        <dl class="contact-grid reveal">
+          <div><dt>Phone</dt><dd><a href="tel:+639109487211">0910 948 7211</a></dd></div>
+          <div><dt>Based in</dt><dd>San Ildefonso, Bulacan, PH</dd></div>
+          <div><dt>Résumé</dt><dd><a href="Resume-Geraldjek-Torres.pdf" download>Download PDF <svg class="ico"><use href="#i-down"/></svg></a></dd></div>
+          <div><dt>References</dt><dd>Available on request</dd></div>
+        </dl>
+      </div>
 
-  </div>
+      <div class="contact-marquee" aria-hidden="true">
+        <div class="cm-track"><span>Available for UI/UX &amp; Front-End roles — </span><span>Available for UI/UX &amp; Front-End roles — </span></div>
+      </div>
+
+      <footer class="footer">
+        <a class="brand" href="#top" aria-label="Back to top"><img src="assets/logo.png" alt="" width="32" height="32"><span>Geraldjek Torres</span></a>
+        <p>© 2026 Geraldjek Medina Torres. Designed &amp; hand-coded in HTML + CSS.</p>
+        <a class="to-top" href="#top">Back to top <svg class="ico"><use href="#i-up"/></svg></a>
+      </footer>
+    </section>
+  </main>
 </body>
 </html>
